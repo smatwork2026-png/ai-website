@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Technologies | AI Knowledge Hub</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">AI HUB <i class="fas fa-brain"></i></a>
+                <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="what-is-ai.html">What is AI?</a></li>
+                    <li><a href="technologies.html" class="active">Technologies</a></li>
+                    <li><a href="uses.html">Uses</a></li>
+                    <li><a href="benefits.html">Benefits & Risks</a></li>
+                    <li><a href="future.html">Future & Career</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container" style="padding-top: 120px;">
+            <h1 class="section-title">Core AI Technologies</h1>
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 50px auto;">AI is not just one thing. It is a
+                collection of technologies that work together to enable machines to sense, comprehend, act, and learn.
+            </p>
+
+            <div class="card" style="margin-bottom: 30px; border-left: 5px solid var(--secondary-color);">
+                <h3>1. Machine Learning (ML)</h3>
+                <p>Machine Learning is a subset of AI that provides systems the ability to automatically learn and
+                    improve from experience without being explicitly programmed. It focuses on the development of
+                    computer programs that can access data and use it to learn for themselves.</p>
+            </div>
+
+            <div class="card" style="margin-bottom: 30px; border-left: 5px solid var(--primary-color);">
+                <h3>2. Deep Learning</h3>
+                <p>Deep Learning is a subset of Machine Learning that uses multi-layered neural networks (deep neural
+                    networks) to simulate the complex decision-making power of the human brain. It is the technology
+                    behind driverless cars and advanced voice control.</p>
+            </div>
+
+            <div class="card" style="margin-bottom: 30px; border-left: 5px solid #ff0055;">
+                <h3>3. Neural Networks</h3>
+                <p>Neural Networks are a series of algorithms that mimic the operations of a human brain to recognize
+                    relationships between vast amounts of data. They are the foundation of Deep Learning.</p>
+            </div>
+
+            <div class="card-grid" style="margin-top: 50px;">
+                <div class="card">
+                    <div style="text-align: center; margin-bottom: 20px;"><i class="fas fa-comments fa-3x"
+                            style="color: var(--secondary-color);"></i></div>
+                    <h3>Natural Language Processing (NLP)</h3>
+                    <p>NLP is a branch of AI that helps computers understand, interpret, and manipulate human language.
+                        Examples include Google Translate, Siri, Alexa, and Chatbots.</p>
+                </div>
+                <div class="card">
+                    <div style="text-align: center; margin-bottom: 20px;"><i class="fas fa-eye fa-3x"
+                            style="color: var(--primary-color);"></i></div>
+                    <h3>Computer Vision</h3>
+                    <p>Computer Vision enables computers and systems to derive meaningful information from digital
+                        images, videos, and other visual inputs. It is used in facial recognition and autonomous
+                        vehicles.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="logo">AI KNOWLEDGE HUB</div>
+            <p>&copy; 2026 AI Knowledge Hub.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
